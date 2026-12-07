@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10231d">
+  <title>Маленькое новогоднее чудо</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <main class="shell">
+    <div class="topline"><span>✦</span> НЕБОЛЬШОЙ НОВОГОДНИЙ СЮРПРИЗ <span>✦</span></div>
+    <section class="card">
+      <div class="ornament" aria-hidden="true">✧</div>
+      <div class="progress-wrap"><div class="progress" id="progress"></div></div>
+      <div id="content" aria-live="polite">
+        <div class="eyebrow">ДЛЯ ЛЕСИ</div>
+        <h1>Маленькое<br><em>новогоднее чудо</em></h1>
+        <div class="divider"><span>❄</span></div>
+        <p class="lead">Леся, привет! Я знаю, что у тебя много дел, поэтому обещаю: это займёт всего пару минут.</p>
+        <p class="sublead">Никаких сложных заданий — только немного зимнего настроения и одно маленькое предложение.</p>
+        <button class="primary" id="start">Ну, удиви меня <span>→</span></button>
+        <p class="tiny">ПРОХОЖДЕНИЕ ЗАЙМЁТ ОКОЛО 2 МИНУТ</p>
+      </div>
+      <div class="card-foot"><span>❄</span><span>БАКУ · ЗИМА</span><span>❄</span></div>
+    </section>
+    <footer>Пусть в декабре будет чуть больше поводов улыбнуться.</footer>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>
